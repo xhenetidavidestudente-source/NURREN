@@ -398,3 +398,10 @@ come utente, voglio scegliere una playlist musicale durante la corsa, per render
 gestione della versione gratuita
 
 come utente, voglio ricevere tre token iniziali, per provare le funzionalità dell'applicazione prima di decidere se continuare a utilizzarle.
+
+
+
+
+logo:
+
+
