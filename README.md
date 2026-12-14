@@ -292,3 +292,109 @@ rischio che gli utenti preferiscano applicazioni concorrenti con funzionalità s
 possibili errori nel rilevamento della distanza, della velocità o della frequenza cardiaca.
 
 difficoltà nel mantenere attiva e coinvolta la community nel lungo periodo.
+
+
+
+user stories – NURREN
+
+accesso e registrazione
+
+come utente, voglio registrarmi e accedere all'applicazione, per poter utilizzare le funzionalità di NURREN.
+
+gestione dei percorsi
+
+come utente, voglio poter utilizzare i percorsi anche offline, per continuare a correre senza una connessione internet.
+
+come utente, voglio cercare rapidamente i percorsi disponibili, per trovare facilmente quello più adatto alle mie esigenze.
+
+come utente, voglio visualizzare percorsi alternativi in caso di problemi lungo il tragitto, per poter continuare la mia corsa.
+
+come utente, voglio inserire filtri per personalizzare i percorsi, per scegliere itinerari in base alle mie preferenze.
+
+come utente, voglio scegliere il livello di difficoltà del percorso, per selezionare un itinerario adatto alla mia preparazione fisica.
+
+come utente, voglio visualizzare il dislivello del percorso selezionato, per conoscere in anticipo le caratteristiche del tragitto.
+
+come utente, voglio salvare i miei percorsi preferiti, per poterli ritrovare e utilizzare facilmente in futuro.
+
+come utente, voglio pubblicare il mio percorso, per condividerlo con gli altri membri della community.
+
+come utente, voglio poter avviare un percorso pubblicato da un altro utente solo se mi trovo nello stesso luogo previsto, per rispettare le condizioni geografiche stabilite dal creatore.
+
+monitoraggio della corsa
+
+come utente, voglio visualizzare i chilometri percorsi, per conoscere la distanza effettuata durante la corsa.
+
+come utente, voglio conoscere le calorie bruciate al termine della corsa, per monitorare il consumo energetico.
+
+come utente, voglio monitorare la mia frequenza cardiaca, per controllare l'andamento della mia attività fisica.
+
+come utente, voglio ricevere un avviso quando la mia frequenza cardiaca supera una determinata soglia, per sapere quando rallentare o fermarmi.
+
+come utente, voglio conoscere il mio passo e la mia velocità durante la corsa, per monitorare le mie prestazioni.
+
+come utente, voglio ricevere informazioni audio a ogni chilometro percorso, per conoscere l'andamento della sessione senza dover guardare lo schermo.
+
+come utente, voglio poter mettere in pausa e riprendere la corsa, per gestire eventuali interruzioni durante l'allenamento.
+
+come utente, voglio che il tracciamento si interrompa automaticamente quando mi fermo e riprenda quando ricomincio a correre, per ottenere dati più precisi.
+
+come utente, voglio impostare un limite massimo di durata della corsa, per gestire meglio il tempo dedicato all'allenamento.
+
+come utente, voglio visualizzare il consumo medio di calorie per chilometro, per analizzare il mio dispendio energetico.
+
+come utente, voglio sincronizzare i dati delle mie corse con altri dispositivi, per avere tutte le informazioni aggiornate.
+
+obiettivi e progressi
+
+come utente, voglio impostare obiettivi settimanali di corsa, per organizzare i miei allenamenti e migliorare gradualmente.
+
+come utente, voglio visualizzare lo storico delle corse effettuate, per consultare i miei allenamenti precedenti.
+
+come utente, voglio confrontare le prestazioni delle corse precedenti, per valutare i miei miglioramenti.
+
+come utente, voglio calcolare il tempo necessario per raggiungere un determinato obiettivo di distanza, per organizzare meglio il mio allenamento.
+
+come utente, voglio visualizzare il numero di corse consecutive effettuate (streak), per essere incentivato a mantenere la costanza.
+
+come utente, voglio ricevere badge e premi al raggiungimento di determinati obiettivi, per essere motivato a continuare ad allenarmi.
+
+come utente, voglio ricevere suggerimenti per migliorare le mie prestazioni, per raggiungere i miei obiettivi sportivi.
+
+come utente, voglio poter eliminare una corsa dallo storico, per gestire i miei dati personali.
+
+promemoria e notifiche
+
+come utente, voglio ricevere promemoria per la corsa quotidiana, per ricordarmi di svolgere il mio allenamento.
+
+come utente, voglio personalizzare le notifiche dell'applicazione, per ricevere soltanto gli avvisi che ritengo utili.
+
+come utente, voglio ricevere informazioni sulle condizioni meteorologiche prima di iniziare una corsa, per decidere se allenarmi all'aperto.
+
+competizioni e socializzazione
+
+come utente, voglio creare un campionato con i miei amici, per sfidarci reciprocamente.
+
+come utente, voglio invitare amici tramite WhatsApp o Instagram, per coinvolgerli nelle competizioni.
+
+come utente, voglio visualizzare una classifica giornaliera aggiornata, per conoscere la mia posizione rispetto agli altri partecipanti.
+
+come utente, voglio decidere la durata del campionato insieme agli altri partecipanti, per stabilire il periodo della competizione.
+
+come utente, voglio condividere i risultati delle mie corse sui social network, per mostrare i miei progressi agli altri utenti.
+
+come utente, voglio segnalare zone pericolose o poco sicure lungo un percorso, per avvisare gli altri corridori.
+
+allenamento e supporto
+
+come utente principiante, voglio consultare una sezione dedicata alla corsa e alla respirazione, per imparare le basi dell'attività fisica.
+
+come utente, voglio trovare informazioni sui dolori legati alla corsa, per comprendere meglio i possibili fastidi durante l'allenamento.
+
+come utente, voglio creare una scheda di corsa provvisoria personalizzata, per seguire un programma adatto alle mie esigenze.
+
+come utente, voglio scegliere una playlist musicale durante la corsa, per rendere l'allenamento più piacevole.
+
+gestione della versione gratuita
+
+come utente, voglio ricevere tre token iniziali, per provare le funzionalità dell'applicazione prima di decidere se continuare a utilizzarle.
