@@ -400,6 +400,15 @@ gestione della versione gratuita
 come utente, voglio ricevere tre token iniziali, per provare le funzionalità dell'applicazione prima di decidere se continuare a utilizzarle.
 
 
+elevator pitch – nurren
+
+nurren è un'app pensata per chi ama correre, sia per chi è alle prime armi sia per chi ha già esperienza.
+
+permette di controllare i propri progressi, come chilometri percorsi, velocità, calorie bruciate e frequenza cardiaca. offre anche la possibilità di creare percorsi personalizzati e salvare quelli preferiti.
+
+inoltre, grazie alle sfide e alle classifiche, è possibile gareggiare con gli amici e motivarsi a vicenda.
+
+nurren vuole rendere la corsa più semplice, divertente e motivante per tutti.
 
 
 logo:
