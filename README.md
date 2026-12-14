@@ -215,3 +215,80 @@ le classifiche dei campionati devono considerare esclusivamente le corse valide 
 un percorso può essere avviato soltanto se rispetta le condizioni geografiche previste dal suo creatore di dominio
 
 le informazioni sulla frequenza cardiaca devono rispettare i limiti e le soglie impostate per l'utente di dominio
+
+
+
+
+analisi swot – NURREN
+
+strengths – punti di forza
+
+possibilità di utilizzare percorsi offline durante la corsa.
+
+monitoraggio delle prestazioni tramite GPS, distanza, velocità e calorie bruciate.
+
+monitoraggio della frequenza cardiaca tramite smartwatch o sensori cardio.
+
+possibilità di creare percorsi personalizzati attraverso filtri specifici.
+
+presenza di campionati e classifiche per sfidare gli amici.
+
+possibilità di condividere i propri percorsi con altri utenti.
+
+presenza di una sezione dedicata ai principianti, con informazioni sulla corsa e sulla respirazione.
+
+possibilità di ricevere suggerimenti per migliorare le proprie prestazioni.
+
+sistema di obiettivi, streak, badge e premi per incentivare la costanza.
+
+weaknesses – punti di debolezza
+
+necessità di una connessione GPS per alcune funzionalità principali.
+
+possibile consumo elevato della batteria durante il tracciamento GPS.
+
+alcune funzionalità richiedono dispositivi esterni, come smartwatch o sensori cardio.
+
+necessità di aggiornare frequentemente i dati dei percorsi e delle mappe.
+
+possibile difficoltà iniziale nell'utilizzo di alcune funzionalità da parte degli utenti meno esperti.
+
+necessità di raccogliere e gestire numerosi dati personali e relativi all'attività fisica.
+
+alcune funzionalità potrebbero richiedere servizi esterni, come mappe, meteo e piattaforme musicali.
+
+opportunities – opportunità
+
+possibilità di ampliare la community attraverso la condivisione dei percorsi.
+
+collaborazione con palestre, associazioni sportive e gruppi di corsa.
+
+possibilità di integrare nuovi modelli di smartwatch e dispositivi per il monitoraggio sportivo.
+
+introduzione di nuove sfide e competizioni tra utenti.
+
+possibilità di aggiungere programmi di allenamento personalizzati in base al livello dell'utente.
+
+possibilità di sviluppare collaborazioni con servizi di mappe e applicazioni sportive.
+
+aumento dell'interesse verso il benessere fisico e l'attività sportiva.
+
+possibilità di introdurre nuove funzionalità premium oltre alla versione base.
+
+threats – minacce
+
+presenza di applicazioni concorrenti già conosciute e utilizzate nel settore del running.
+
+eventuali problemi tecnici legati al GPS o ai servizi di mappe esterni.
+
+incompatibilità con alcuni dispositivi o sistemi operativi.
+
+possibili problemi relativi alla privacy e alla protezione dei dati personali.
+
+dipendenza da servizi esterni che potrebbero modificare i propri costi o condizioni di utilizzo.
+
+rischio che gli utenti preferiscano applicazioni concorrenti con funzionalità simili.
+
+possibili errori nel rilevamento della distanza, della velocità o della frequenza cardiaca.
+
+difficoltà nel mantenere attiva e coinvolta la community nel lungo periodo.
